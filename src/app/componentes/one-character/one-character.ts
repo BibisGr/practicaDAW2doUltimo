@@ -11,21 +11,35 @@ import { Router } from "@angular/router";
 })
 export class OneCharacter implements OnInit {
 
-  currentpage!:number
+  currentpage!: number
   @Input('id') id!: number;
   oneChar?: FinalSpaceChar;
+  todoslosPersonajes?:number;
 
   constructor(
     private service: SMService,
     private router: Router
-  ) { }
+  ) { 
+    service.getAllChar().subscribe(
+      {
+        next:(data)=>{
+          this.todoslosPersonajes = data.length
+          console.log('cantidad de personajes' + this.todoslosPersonajes)
+        }
+      }
+    )
+  }
 
   ngOnInit(): void {
+    this.currentpage = this.id
+    //pasar el id del personaje a la current page
     this.loadOneChar()
+    //funcion que carga el componente
   }
 
   loadOneChar() {
-    const charId = String(this.id);
+    const charId = String(this.currentpage);
+    //cambio el this.id por this.currentpage
     this.service.getOneChar(charId).subscribe(
       {
         next: (data) => {
@@ -35,22 +49,29 @@ export class OneCharacter implements OnInit {
           console.log('no se cargaron los datos', err)
         },
         complete: () => {
+          //esta linea le dice a la ruta que se convierta en la current page
           this.router.navigate([`personaje/${charId}`]);
           console.log('carga de datos correcta')
         }
       }
     )
   }
-  last() {
-    throw new Error('Method not implemented.');
-  }
-  next() {
-    throw new Error('Method not implemented.');
-  }
   first() {
-    throw new Error('Method not implemented.');
+    this.currentpage = 1
+    this.loadOneChar()
   }
   prev() {
-    throw new Error('Method not implemented.');
+    --this.currentpage
+    this.loadOneChar()
   }
+  next() {
+    ++this.currentpage
+    this.loadOneChar()
+  }
+  last() {
+    this.currentpage = this.todoslosPersonajes!
+    this.loadOneChar()
+  }
+
+
 }
