@@ -1,0 +1,5 @@
+1Crear el proyecto(check)
+2 configurar el bootstrap(check)
+3 configurar las rutas(check)
+4 crear componentes para las rutas (check)
+5 configurar en app.config los provider para rutas dinamicas y input binding(check)

@@ -1,0 +1,23 @@
+
+<div class="row">
+    <h2>Cantidad de Personajes {{allChar.length}}</h2>
+    <div class="col-12 d-flex flex-wrap justify-content-evenly">
+        @for (char of allChar; track char.id) {
+            <div class="card col-3 m-2">
+                <div class="card-header">
+                    <img width="100%" src={{char.img_url}} alt={{char.name}}>
+                </div>
+                <div class="card-body">
+                    <h2>{{char.alias}}</h2>
+                    <h3>{{char.gender}}</h3>
+                    <h4>{{char.species}}</h4>
+                </div>
+                <div class="card-footer">
+                  <p> {{char.id}}</p> 
+                  <button [routerLink]="'/personaje/'+ char.id" class="btn btn-primary">Ver detalles</button>
+                </div>
+            </div>
+
+        }
+    </div>
+</div>

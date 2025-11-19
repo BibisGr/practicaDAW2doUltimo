@@ -1,0 +1,525 @@
+{
+    "count": "20",
+    "data": [
+        {
+            "id": "1",
+            "nombre": "Serena Stukino",
+            "alias": "Sailor Moon",
+            "colores": [
+                "Azul",
+                "Rojo",
+                "Amarillo"
+            ],
+            "poderes": [
+                "Transformación Luna",
+                "Ataque de Tiara de Luna",
+                "Cristal de Luna"
+            ],
+            "armas": [
+                "Tiara de Luna",
+                "Lata de Luna",
+                "Cristal de Luna"
+            ],
+            "mascota": [
+                {
+                    "raza": "gato",
+                    "nombre": "Luna"
+                }
+            ]
+        },
+        {
+            "id": "2",
+            "nombre": "Ami Mizuno",
+            "alias": "Sailor Mercury",
+            "colores": [
+                "Azul",
+                "Blanco",
+                "Negro"
+            ],
+            "poderes": [
+                "Transformación Mercurio",
+                "Rayo de Agua",
+                "Destello Helado"
+            ],
+            "armas": [
+                "Llave Mercurio",
+                "Computadora Miniatura",
+                "Anteojos de Mercurio"
+            ],
+            "mascota": [
+                {
+                    "raza": "gato",
+                    "nombre": "Artemis"
+                }
+            ]
+        },
+        {
+            "id": "3",
+            "nombre": "Rei Hino",
+            "alias": "Sailor Mars",
+            "colores": [
+                "Rojo",
+                "Negro",
+                "Dorado"
+            ],
+            "poderes": [
+                "Transformación Marte",
+                "Bola de Fuego Marte",
+                "Espíritu Fuego Marte"
+            ],
+            "armas": [
+                "Llave Marte",
+                "Yin Yang",
+                "Talismán"
+            ],
+            "mascota": [
+                {
+                    "raza": "pájaro",
+                    "nombre": "Phobos y Deimos"
+                }
+            ]
+        },
+        {
+            "id": "4",
+            "nombre": "Lita Kino",
+            "alias": "Sailor Jupiter",
+            "colores": [
+                "Verde",
+                "Rosa",
+                "Blanco"
+            ],
+            "poderes": [
+                "Transformación Júpiter",
+                "Rayo Supremo",
+                "Relámpago Jupiteriano"
+            ],
+            "armas": [
+                "Llave Júpiter",
+                "Cintura de Poder",
+                "Flores de Luz"
+            ],
+            "mascota": [
+                {
+                    "raza": "gato",
+                    "nombre": "No aplica"
+                }
+            ]
+        },
+        {
+            "id": "5",
+            "nombre": "Mina Aino",
+            "alias": "Sailor Venus",
+            "colores": [
+                "Naranja",
+                "Amarillo",
+                "Blanco"
+            ],
+            "poderes": [
+                "Transformación Venus",
+                "Cadena de Amor de Venus",
+                "Relámpago de Amor Dorado"
+            ],
+            "armas": [
+                "Llave Venus",
+                "Cadena de Amor",
+                "Pulsera de Amor"
+            ],
+            "mascota": [
+                {
+                    "raza": "gato",
+                    "nombre": "Artemis"
+                }
+            ]
+        },
+        {
+            "id": "6",
+            "nombre": "Darien Chiba",
+            "alias": "Tuxedo Mask",
+            "colores": [
+                "Negro",
+                "Blanco",
+                "Rojo"
+            ],
+            "poderes": [
+                "Inteligencia y Agilidad",
+                "Rosa de Cristal",
+                "Memoria de Vidas Pasadas"
+            ],
+            "armas": [
+                "Rosa de Cristal",
+                "Capa",
+                "Máscara"
+            ],
+            "mascota": [
+                {
+                    "raza": "humano",
+                    "nombre": "Endymion"
+                }
+            ]
+        },
+        {
+            "id": "7",
+            "nombre": "Rini Tsukino",
+            "alias": "Sailor Chibi Moon",
+            "colores": [
+                "Rosa",
+                "Blanco",
+                "Rojo"
+            ],
+            "poderes": [
+                "Transformación Chibi Moon",
+                "Ataque Rosa Chibi",
+                "Llave Rosa"
+            ],
+            "armas": [
+                "Llave Rosa",
+                "Abanico Lunar",
+                "Cristal de Plata"
+            ],
+            "mascota": [
+                {
+                    "raza": "gato",
+                    "nombre": "Diana"
+                }
+            ]
+        },
+        {
+            "id": "8",
+            "nombre": "Hotaru Tomoe",
+            "alias": "Sailor Saturn",
+            "colores": [
+                "Púrpura",
+                "Negro",
+                "Verde"
+            ],
+            "poderes": [
+                "Transformación Saturno",
+                "Silencio Destructor",
+                "Resurrección de Saturno"
+            ],
+            "armas": [
+                "Talismán Saturno",
+                "Guadaña Silenciosa",
+                "Energía Oscura"
+            ],
+            "mascota": [
+                {
+                    "raza": "perro",
+                    "nombre": "Kaoli"
+                }
+            ]
+        },
+        {
+            "id": "9",
+            "nombre": "Michiru Kaioh",
+            "alias": "Sailor Neptune",
+            "colores": [
+                "Verde Oscuro",
+                "Azul",
+                "Turquesa"
+            ],
+            "poderes": [
+                "Transformación Neptuno",
+                "Espejo Profundo",
+                "Violín de las Aguas"
+            ],
+            "armas": [
+                "Talismán Neptuno",
+                "Espejo Profundo",
+                "Violín"
+            ],
+            "mascota": [
+                {
+                    "raza": "humano",
+                    "nombre": "Haruka"
+                }
+            ]
+        },
+        {
+            "id": "10",
+            "nombre": "Haruka Tenou",
+            "alias": "Sailor Uranus",
+            "colores": [
+                "Azul Marino",
+                "Dorado",
+                "Blanco"
+            ],
+            "poderes": [
+                "Transformación Urano",
+                "Vendaval Planetario",
+                "Fulgor de Urano"
+            ],
+            "armas": [
+                "Talismán Urano",
+                "Espada del Viento",
+                "Energía Eléctrica"
+            ],
+            "mascota": [
+                {
+                    "raza": "humano",
+                    "nombre": "Michiru"
+                }
+            ]
+        },
+        {
+            "id": "11",
+            "nombre": "Setsuna Meioh",
+            "alias": "Sailor Pluto",
+            "colores": [
+                "Rojo Oscuro",
+                "Verde",
+                "Negro"
+            ],
+            "poderes": [
+                "Transformación Plutón",
+                "Bomba de Muerte de Plutón",
+                "Control del Tiempo"
+            ],
+            "armas": [
+                "Talismán Plutón",
+                "Bastón del Tiempo",
+                "Llave del Tiempo"
+            ],
+            "mascota": [
+                {
+                    "raza": "humano",
+                    "nombre": "Tripuletes"
+                }
+            ]
+        },
+        {
+            "id": "12",
+            "nombre": "Natsumi Ando",
+            "alias": "Sailor Star Fighter",
+            "colores": [
+                "Amarillo",
+                "Naranja",
+                "Dorado"
+            ],
+            "poderes": [
+                "Transformación Star Fighter",
+                "Luz de Estrella Fugaz",
+                "Explosión Cósmica"
+            ],
+            "armas": [
+                "Estrella de Combate",
+                "Puños de Fuego",
+                "Energía Estelar"
+            ],
+            "mascota": [
+                {
+                    "raza": "humano",
+                    "nombre": "Kakyuu"
+                }
+            ]
+        },
+        {
+            "id": "13",
+            "nombre": "Yaten Kou",
+            "alias": "Sailor Star Healer",
+            "colores": [
+                "Rojo",
+                "Blanco",
+                "Negro"
+            ],
+            "poderes": [
+                "Transformación Star Healer",
+                "Función de Curación",
+                "Sensibilidad Cósmica"
+            ],
+            "armas": [
+                "Corazón Estelar",
+                "Energía de Curación",
+                "Poder Empático"
+            ],
+            "mascota": [
+                {
+                    "raza": "humano",
+                    "nombre": "Kakyuu"
+                }
+            ]
+        },
+        {
+            "id": "14",
+            "nombre": "Taiki Kou",
+            "alias": "Sailor Star Maker",
+            "colores": [
+                "Verde",
+                "Blanco",
+                "Azul"
+            ],
+            "poderes": [
+                "Transformación Star Maker",
+                "Creador de Estrellas",
+                "Inteligencia Cósmica"
+            ],
+            "armas": [
+                "Estrella Creativa",
+                "Energía Intelectual",
+                "Poder de Transformación"
+            ],
+            "mascota": [
+                {
+                    "raza": "humano",
+                    "nombre": "Kakyuu"
+                }
+            ]
+        },
+        {
+            "id": "15",
+            "nombre": "Tsukino Ikuko",
+            "alias": "Madre de Serena",
+            "colores": [
+                "Marrón",
+                "Rosa",
+                "Blanco"
+            ],
+            "poderes": [
+                "Apoyo Maternal",
+                "Sabiduría Parental",
+                "Amor Incondicional"
+            ],
+            "armas": [
+                "Amor de Madre",
+                "Paciencia",
+                "Consejo Sabio"
+            ],
+            "mascota": [
+                {
+                    "raza": "humano",
+                    "nombre": "Familia Tsukino"
+                }
+            ]
+        },
+        {
+            "id": "16",
+            "nombre": "Shingo Tsukino",
+            "alias": "Hermano de Serena",
+            "colores": [
+                "Azul",
+                "Negro",
+                "Blanco"
+            ],
+            "poderes": [
+                "Apoyo Familiar",
+                "Hermano Leal",
+                "Testigo del Bien y el Mal"
+            ],
+            "armas": [
+                "Amor Fraternal",
+                "Determinación",
+                "Solidaridad"
+            ],
+            "mascota": [
+                {
+                    "raza": "gato",
+                    "nombre": "Luna"
+                }
+            ]
+        },
+        {
+            "id": "17",
+            "nombre": "Molly Baker",
+            "alias": "Amiga de Serena",
+            "colores": [
+                "Rosa",
+                "Blanco",
+                "Rojo"
+            ],
+            "poderes": [
+                "Amistad Verdadera",
+                "Apoyo Emocional",
+                "Compasión"
+            ],
+            "armas": [
+                "Bondad",
+                "Escucha Activa",
+                "Comprensión"
+            ],
+            "mascota": [
+                {
+                    "raza": "humano",
+                    "nombre": "Familia Baker"
+                }
+            ]
+        },
+        {
+            "id": "18",
+            "nombre": "Andrew Furuhata",
+            "alias": "Amigo de Serena",
+            "colores": [
+                "Azul",
+                "Negro",
+                "Blanco"
+            ],
+            "poderes": [
+                "Amistad Leal",
+                "Apoyo Constante",
+                "Humor"
+            ],
+            "armas": [
+                "Lealtad",
+                "Buen Humor",
+                "Valentía"
+            ],
+            "mascota": [
+                {
+                    "raza": "humano",
+                    "nombre": "Amigos"
+                }
+            ]
+        },
+        {
+            "id": "19",
+            "nombre": "Queen Beryl",
+            "alias": "Villana Reina de la Oscuridad",
+            "colores": [
+                "Negro",
+                "Púrpura",
+                "Rojo"
+            ],
+            "poderes": [
+                "Magia Oscura",
+                "Control Mental",
+                "Invocación de Monstruos"
+            ],
+            "armas": [
+                "Espejo Mágico",
+                "Energía Oscura",
+                "Poder del Caos"
+            ],
+            "mascota": [
+                {
+                    "raza": "entidad",
+                    "nombre": "Negaforce"
+                }
+            ]
+        },
+        {
+            "id": "20",
+            "nombre": "Wiseman",
+            "alias": "Sabio del Tiempo Futuro",
+            "colores": [
+                "Negro",
+                "Verde Oscuro",
+                "Gris"
+            ],
+            "poderes": [
+                "Control del Tiempo",
+                "Visión del Futuro",
+                "Manipulación de Realidad"
+            ],
+            "armas": [
+                "Cristal de Nemesis",
+                "Poder del Caos",
+                "Energía Oscura"
+            ],
+            "mascota": [
+                {
+                    "raza": "entidad",
+                    "nombre": "Caos Infinito"
+                }
+            ]
+        }
+    ]
+}

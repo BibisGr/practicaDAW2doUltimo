@@ -1,0 +1,27 @@
+<div class="row d-flex justify-content-center flex-column align-items-center">
+    <div class="col-3 d-flex justify-content-center">
+        <button (click)="first()" class="btn btn-warning m-2">Primero</button>
+        <button (click)="prev()"  class="btn btn-warning m-2">Anterior</button>
+        <button (click)="next()"  class="btn btn-warning m-2">Siguiente</button>
+        <button (click)="last()"  class="m-2 btn btn-warning">Ultimo</button>
+    </div>
+
+    <div class="col-3 d-flex justify-content-center">
+    </div>
+    <div class="col-6">
+        <div class="card">
+            <div class="card-header">
+                <img src={{oneChar?.img_url}} alt={{oneChar?.name}}>
+            </div>
+            <div class="card-body">
+                <h4>{{oneChar?.alias}}</h4>
+                <h4>{{oneChar?.gender}}</h4>
+                <h5>{{oneChar?.origin}}</h5>
+                <h5>{{oneChar?.species}}</h5>
+            </div>
+            <div class="card-footer">
+                {{oneChar?.id}}
+            </div>
+        </div>
+
+    </div>
