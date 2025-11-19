@@ -1,27 +1,39 @@
-<div class="row d-flex justify-content-center flex-column align-items-center">
-    <div class="col-3 d-flex justify-content-center">
-        <button (click)="first()" class="btn btn-warning m-2">Primero</button>
-        <button (click)="prev()"  class="btn btn-warning m-2">Anterior</button>
-        <button (click)="next()"  class="btn btn-warning m-2">Siguiente</button>
-        <button (click)="last()"  class="m-2 btn btn-warning">Ultimo</button>
+<div class="character-container min-vh-100 bg-dark d-flex flex-column justify-content-center align-items-center py-5">
+    <div class="controls-section mb-5">
+        <button (click)="first()" class="nav-btn btn fw-bold m-2">⏮ Primero</button>
+        <button (click)="prev()" class="nav-btn btn fw-bold m-2">◀ Anterior</button>
+        <button (click)="next()" class="nav-btn btn fw-bold m-2">Siguiente ▶</button>
+        <button (click)="last()" class="nav-btn btn fw-bold m-2">Ultimo ⏭</button>
     </div>
 
-    <div class="col-3 d-flex justify-content-center">
-    </div>
-    <div class="col-6">
-        <div class="card">
-            <div class="card-header">
-                <img src={{oneChar?.img_url}} alt={{oneChar?.name}}>
+    <div class="col-lg-10 col-md-11 col-sm-12 px-3">
+        <div class="character-card">
+            <div class="character-body">
+                <h6 class="character-title">{{oneChar?.name}}</h6>
+                <h6 class="character-title">Alias:</h6>
+                @for (alia of oneChar?.alias; track $index) {
+                    <p>- {{alia}}</p>
+                }
+                <div class="character-footer">
+                    <span class="character-id">ID: {{oneChar?.id}}</span>
+                </div>
             </div>
-            <div class="card-body">
-                <h4>{{oneChar?.alias}}</h4>
-                <h4>{{oneChar?.gender}}</h4>
-                <h5>{{oneChar?.origin}}</h5>
-                <h5>{{oneChar?.species}}</h5>
-            </div>
-            <div class="card-footer">
-                {{oneChar?.id}}
+            <div class="character-header m-5">
+                <img src={{oneChar?.img_url}} alt={{oneChar?.name}} class="character-img mb-3">
+                                <div class="character-info">
+                    <div class="info-row">
+                        <span class="info-label">Género:</span>
+                        <span class="info-value">{{oneChar?.gender}}</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">Origen:</span>
+                        <span class="info-value">{{oneChar?.origin}}</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">Especie:</span>
+                        <span class="info-value">{{oneChar?.species}}</span>
+                    </div>
+                </div>
             </div>
         </div>
-
     </div>

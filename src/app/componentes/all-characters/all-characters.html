@@ -1,23 +1,61 @@
+<div class="row bg-dark min-vh-100 py-5 px-2">
+    <div class="col-12 mb-5">
+        <h2 class="text-center fw-bold"
+            style="color: #00d4ff; font-size: 2.5rem; text-transform: uppercase; letter-spacing: 2px;">
+            Cantidad de Personajes
+            <span class="badge rounded-pill"
+                style="background: linear-gradient(135deg, #00d4ff, #0099cc); color: #000; font-size: 1.2rem; padding: 0.5rem 1rem;">{{allChar.length}}</span>
+        </h2>
+    </div>
 
-<div class="row">
-    <h2>Cantidad de Personajes {{allChar.length}}</h2>
     <div class="col-12 d-flex flex-wrap justify-content-evenly">
         @for (char of allChar; track char.id) {
-            <div class="card col-3 m-2">
-                <div class="card-header">
-                    <img width="100%" src={{char.img_url}} alt={{char.name}}>
-                </div>
-                <div class="card-body">
-                    <h2>{{char.alias}}</h2>
-                    <h3>{{char.gender}}</h3>
-                    <h4>{{char.species}}</h4>
-                </div>
-                <div class="card-footer">
-                  <p> {{char.id}}</p> 
-                  <button [routerLink]="'/personaje/'+ char.id" class="btn btn-primary">Ver detalles</button>
-                </div>
+        <div class="card border-0 m-3 character-card"
+            style="width: 320px; background: linear-gradient(135deg, #1a1a1a, #0d0d0d); border: 2px solid #00d4ff; border-radius: 15px; overflow: hidden; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);">
+
+            <div class="card-header border-0 p-0 overflow-hidden" style="border-bottom: 2px solid #00d4ff;">
+                <img width="100%" height="250" src={{char.img_url}} alt={{char.name}} class="character-img"
+                    style="object-fit: cover; transition: transform 0.3s ease;">
             </div>
+
+            <div class="card-body px-4 py-4">
+                <h2 class="mb-3 fw-bold" style="color: #00d4ff; font-size: 2rem;">{{char.name}}</h2>
+                <h2 class="mb-3 "
+                    style="color: #00d4ff; font-size: 1.4rem; text-transform: uppercase; letter-spacing: 1px;">
+                    Alias</h2>
+                    @for (alia of char.alias; track $index) {
+                        <h6 style="color: #00d4ff"> - {{alia}}</h6>
+                    }
+                <h3 class="mb-2 fw-500" style="color: #b0b0b0; font-size: 1rem;">{{char.gender}}</h3>
+                <h4 style="color: #888888; font-weight: 400; font-size: 0.95rem;">{{char.species}}</h4>
+            </div>
+
+            <div class="card-footer border-0 d-flex justify-content-between align-items-center px-4 py-3"
+                style="background: rgba(0, 212, 255, 0.08); border-top: 1px solid rgba(0, 212, 255, 0.2);">
+                <p class="mb-0 fw-bold" style="color: #00d4ff; font-size: 0.9rem;">#{{char.id}}</p>
+                <button [routerLink]="'/personaje/'+ char.id" class="btn btn-sm fw-bold character-btn"
+                    style="background: linear-gradient(135deg, #00d4ff, #0099cc); color: #000; border: none; border-radius: 8px; padding: 0.5rem 1.2rem; transition: all 0.3s ease; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">
+                    Ver detalles
+                </button>
+            </div>
+        </div>
 
         }
     </div>
+
+    <style>
+        .character-card:hover {
+            box-shadow: 0 0 30px rgba(0, 212, 255, 0.6), 0 0 60px rgba(0, 212, 255, 0.3) !important;
+            transform: translateY(-10px);
+        }
+
+        .character-img:hover {
+            transform: scale(1.08);
+        }
+
+        .character-btn:hover {
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.8);
+            transform: scale(1.08);
+        }
+    </style>
 </div>
